@@ -67,7 +67,7 @@
   "$.open_pr_progress.baseline.done": 21050,
   "$.open_pr_progress.baseline.total": 40121,
   "$.open_pr_progress.baseline.percent": 52.47,
-  "$.open_pr_progress.potential.done": 21930,
-  "$.open_pr_progress.potential.total": 42151,
-  "$.open_pr_progress.potential.percent": 52.03
+  "$.open_pr_progress.potential.done": 21945,
+  "$.open_pr_progress.potential.total": 42164,
+  "$.open_pr_progress.potential.percent": 52.05
 }
