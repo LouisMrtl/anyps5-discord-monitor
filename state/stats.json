@@ -1,7 +1,7 @@
 {
-  "$.libraries.done": 25325,
+  "$.libraries.done": 25285,
   "$.libraries.total": 42557,
-  "$.libraries.percent": 59.51,
+  "$.libraries.percent": 59.41,
   "$.shaders.done": 1166,
   "$.shaders.total": 1166,
   "$.shaders.percent": 100.0,
@@ -64,10 +64,10 @@
   "$.shader_source.profiles.gfx1013.forms[24].total": 22,
   "$.shader_source.profiles.gfx1013.forms[25].total": 190,
   "$.shader_source.profiles.gfx1013.forms[26].total": 190,
-  "$.open_pr_progress.baseline.done": 25325,
+  "$.open_pr_progress.baseline.done": 25285,
   "$.open_pr_progress.baseline.total": 42557,
-  "$.open_pr_progress.baseline.percent": 59.51,
-  "$.open_pr_progress.potential.done": 25532,
+  "$.open_pr_progress.baseline.percent": 59.41,
+  "$.open_pr_progress.potential.done": 25485,
   "$.open_pr_progress.potential.total": 44197,
-  "$.open_pr_progress.potential.percent": 57.77
+  "$.open_pr_progress.potential.percent": 57.66
 }
